@@ -16,6 +16,7 @@ This website is always a work-in-progress. Expect things to unexpectedly break f
 
 ### Added reviews
 
+- Non-fiction: [**Tyrant Lizard Queen: The Love, Life, and Terror of Earth's Greatest Carnivore**](reviews/nonfiction/2026/20261119-TyrantLizardQueen.md) by Riley Black *(2026/11/19)*
 - On-line: ["Model Collapse"](reviews/online/2026/20261119-ModelCollapse.md) by Matthew Kressel *(2026/11/19)*
 - On-line: ["The Date"](reviews/online/2026/20261117-TheDate.md) by Ian McDonald *(2026/11/17)*
 - On-line: ["The Next Closest Thing"](reviews/online/2026/20261116-NextClosestThing.md) by Guan Un *(2026/11/16)*
@@ -37,4 +38,3 @@ This website is always a work-in-progress. Expect things to unexpectedly break f
 - Non-fiction: [**This Is for Everyone**](reviews/nonfiction/2026/20260913-ThisIsForEveryone.md) by Tim Berners-Lee *(2026/09/13)*
 - Non-fiction: [**Square Kilometre Array: A Science Mega-Project in the Making, 1990-2012**](reviews/nonfiction/2026/20260903-SquareKilometreArray.md) by Richard T. Schilizzi, Ronald D. Ekers, Peter E. Dewdney, Philip Crosby *(2026/09/03)*
 - Fiction: [**The Hitchhiker's Guide to the Galaxy**](reviews/fiction/2026/20260902-HitchHikersGuideGalaxy.md) by Douglas Adams, illustrated by Chris Riddell *(2026/09/02)*
-- Fiction: [**Kill All Wizards**](reviews/fiction/2026/20260901-KillAllWizards.md) by Jedediah Berry *(2026/09/01)*

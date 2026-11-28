@@ -10,6 +10,7 @@ This is the main index page of my review of books (both fiction and non-fiction,
 
 ## Latest Reviews Added
 
+- Non-fiction: [**Tyrant Lizard Queen: The Love, Life, and Terror of Earth's Greatest Carnivore**](nonfiction/2026/20261119-TyrantLizardQueen.md) by Riley Black *(2026/11/19)*
 - On-line: ["Model Collapse"](online/2026/20261119-ModelCollapse.md) by Matthew Kressel *(2026/11/19)*
 - On-line: ["The Date"](online/2026/20261117-TheDate.md) by Ian McDonald *(2026/11/17)*
 - On-line: ["The Next Closest Thing"](online/2026/20261116-NextClosestThing.md) by Guan Un *(2026/11/16)*
@@ -37,4 +38,3 @@ This is the main index page of my review of books (both fiction and non-fiction,
 - Fiction: [**There Is No Antimemetics Division**](fiction/2026/20260821-NoAntimemeticsDivision.md) by qntm *(2026/08/21)*
 - Non-fiction: [**How Flowers Made Our World: The Story of Nature'S Revolutionaries**](nonfiction/2026/20260816-FlowersMadeOurWorld.md) by David George Haskell *(2026/08/16)*
 - Fiction: [**Hard Reboot**](fiction/2026/20260814-HardReboot.md) by Django Wexler *(2026/08/14)*
-- On-line: ["Freediver"](online/2026/20260813-Freediver.md) by Isabel J. Kim *(2026/08/13)*
