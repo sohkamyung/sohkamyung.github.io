@@ -10,6 +10,7 @@ This is the main page of my on-line reviews, organised by the start/end date the
 
 ## Latest Reviews Added
 
+- ["It Might Be He Returns"](2026/20261130-MightBeHeReturns.md) by Fatima Taqvi *(2026/11/30)*
 - ["Model Collapse"](2026/20261119-ModelCollapse.md) by Matthew Kressel *(2026/11/19)*
 - ["The Date"](2026/20261117-TheDate.md) by Ian McDonald *(2026/11/17)*
 - ["The Next Closest Thing"](2026/20261116-NextClosestThing.md) by Guan Un *(2026/11/16)*
@@ -37,4 +38,3 @@ This is the main page of my on-line reviews, organised by the start/end date the
 - ["The Witch and the Wyrm"](2025/20250511-WitchWyrm.md) by Elizabeth Bear *(2025/05/11)*
 - ["What I Saw Before the War"](2025/20250508-SawBeforeWar.md) by Alaya Dawn Johnson *(2025/05/08)*
 - ["Agate Way"](2025/20250507-AgateWay.md) by Laird Barron *(2025/05/07)*
-- ["After the Invasion of the Bug-Eyed Aliens"](2025/20250506-AfterInvasionBugEyedAliens.md) by Rachel Swirsky *(2025/05/06)*

@@ -6,6 +6,7 @@ This is the page of my on-line reviews in 2026, organised by the start/end date 
 
 ## Reviewed in 2026
 
+- ["It Might Be He Returns"](20261130-MightBeHeReturns.md) by Fatima Taqvi *(2026/11/30)*
 - ["Model Collapse"](20261119-ModelCollapse.md) by Matthew Kressel *(2026/11/19)*
 - ["The Date"](20261117-TheDate.md) by Ian McDonald *(2026/11/17)*
 - ["The Next Closest Thing"](20261116-NextClosestThing.md) by Guan Un *(2026/11/16)*

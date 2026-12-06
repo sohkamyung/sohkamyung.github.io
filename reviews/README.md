@@ -10,6 +10,8 @@ This is the main index page of my review of books (both fiction and non-fiction,
 
 ## Latest Reviews Added
 
+- Fiction: [**Shroud**](fiction/2026/20261124-Shroud.md) by Adrian Tchaikovsky *(2026/11/24)*
+- On-line: ["It Might Be He Returns"](online/2026/20261130-MightBeHeReturns.md) by Fatima Taqvi *(2026/11/30)*
 - Non-fiction: [**Tyrant Lizard Queen: The Love, Life, and Terror of Earth's Greatest Carnivore**](nonfiction/2026/20261119-TyrantLizardQueen.md) by Riley Black *(2026/11/19)*
 - On-line: ["Model Collapse"](online/2026/20261119-ModelCollapse.md) by Matthew Kressel *(2026/11/19)*
 - On-line: ["The Date"](online/2026/20261117-TheDate.md) by Ian McDonald *(2026/11/17)*
@@ -36,5 +38,3 @@ This is the main index page of my review of books (both fiction and non-fiction,
 - Non-fiction: [**Snakes of the World: A Guide to Every Family**](nonfiction/2026/20260827-SnakesWorld.md) by Mark O'Shea *(2026/08/27)*
 - Fiction: [**Sea of Charms**](fiction/2026/20260825-SeaOfCharms.md) by Sarah Beth Durst *(2026/08/25)*
 - Fiction: [**There Is No Antimemetics Division**](fiction/2026/20260821-NoAntimemeticsDivision.md) by qntm *(2026/08/21)*
-- Non-fiction: [**How Flowers Made Our World: The Story of Nature'S Revolutionaries**](nonfiction/2026/20260816-FlowersMadeOurWorld.md) by David George Haskell *(2026/08/16)*
-- Fiction: [**Hard Reboot**](fiction/2026/20260814-HardReboot.md) by Django Wexler *(2026/08/14)*
