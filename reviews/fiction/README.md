@@ -10,6 +10,7 @@ This is the main page of my fiction book reviews, organised by the start/end dat
 
 ## Latest Reviews Added
 
+- [**Oliver's Great Big Universe: Volcanoes Are Hot!**](2026/20261207-VolcanosAreHot.md) by Jorge Cham *(2026/12/07)*
 - [**Shroud**](2026/20261124-Shroud.md) by Adrian Tchaikovsky *(2026/11/24)*
 - [**Sinophagia: A Celebration of Chinese Horror 2024**](2026/20261112-Sinophagia.md) edited by Xueting Christine Ni *(2026/11/12)*
 - [**The Somewhat Wicked Witch of Brigandale**](2026/20261109-SomewhatWickedWitchBrigandale.md) by C.M. Waggoner *(2026/11/09)*
@@ -37,4 +38,3 @@ This is the main page of my fiction book reviews, organised by the start/end dat
 - [**How to Become the Dark Lord and Die Trying**](2026/20260610-BecomeDarkLordDieTrying.md) by Django Wexler *(2026/06/10)*
 - [**The Enchanted Greenhouse**](2026/20260603-EnchantedGreenhouse.md) by Sarah Beth Durst *(2026/06/03)*
 - [**Sorry Please Thank You: Stories**](2026/20260520-SorryPleaseThankYou.md) by Charles Yu *(2026/05/20)*
-- [**Brigands and Breadknives**](2026/20260430-BrigandsBreadknives.md) by Travis Baldree *(2026/04/30)*

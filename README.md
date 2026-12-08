@@ -16,6 +16,7 @@ This website is always a work-in-progress. Expect things to unexpectedly break f
 
 ### Added reviews
 
+- Fiction: [**Oliver's Great Big Universe: Volcanoes Are Hot!**](reviews/fiction/2026/20261207-VolcanosAreHot.md) by Jorge Cham *(2026/12/07)*
 - Fiction: [**Shroud**](reviews/fiction/2026/20261124-Shroud.md) by Adrian Tchaikovsky *(2026/11/24)*
 - On-line: ["It Might Be He Returns"](reviews/online/2026/20261130-MightBeHeReturns.md) by Fatima Taqvi *(2026/11/30)*
 - Non-fiction: [**Tyrant Lizard Queen: The Love, Life, and Terror of Earth's Greatest Carnivore**](reviews/nonfiction/2026/20261119-TyrantLizardQueen.md) by Riley Black *(2026/11/19)*
@@ -37,4 +38,3 @@ This website is always a work-in-progress. Expect things to unexpectedly break f
 - Fiction: [**Wooing the Witch Queen**](reviews/fiction/2026/20260929-WooingWitchQueen.md) by Stephanie Burgis *(2026/09/29)*
 - Fiction: [**Storyteller: A Tanith Lee Tribute Anthology**](reviews/fiction/2026/20260922-Storyteller.md) edited by Julie C. Day, Carina Bissett, Craig Laurance Gidney *(2026/09/22)*
 - Magazine: Clarkesworld Magazine, [Issue 240](reviews/magazines/Clarkesworld/20260917-Clarkesworld240.md) *(2026/09/17)*
-- Non-fiction: [**This Is for Everyone**](reviews/nonfiction/2026/20260913-ThisIsForEveryone.md) by Tim Berners-Lee *(2026/09/13)*

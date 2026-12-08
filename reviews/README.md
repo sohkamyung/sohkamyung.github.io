@@ -10,6 +10,7 @@ This is the main index page of my review of books (both fiction and non-fiction,
 
 ## Latest Reviews Added
 
+- Fiction: [**Oliver's Great Big Universe: Volcanoes Are Hot!**](fiction/2026/20261207-VolcanosAreHot.md) by Jorge Cham *(2026/12/07)*
 - Fiction: [**Shroud**](fiction/2026/20261124-Shroud.md) by Adrian Tchaikovsky *(2026/11/24)*
 - On-line: ["It Might Be He Returns"](online/2026/20261130-MightBeHeReturns.md) by Fatima Taqvi *(2026/11/30)*
 - Non-fiction: [**Tyrant Lizard Queen: The Love, Life, and Terror of Earth's Greatest Carnivore**](nonfiction/2026/20261119-TyrantLizardQueen.md) by Riley Black *(2026/11/19)*
@@ -37,4 +38,3 @@ This is the main index page of my review of books (both fiction and non-fiction,
 - Fiction: [**Kill All Wizards**](fiction/2026/20260901-KillAllWizards.md) by Jedediah Berry *(2026/09/01)*
 - Non-fiction: [**Snakes of the World: A Guide to Every Family**](nonfiction/2026/20260827-SnakesWorld.md) by Mark O'Shea *(2026/08/27)*
 - Fiction: [**Sea of Charms**](fiction/2026/20260825-SeaOfCharms.md) by Sarah Beth Durst *(2026/08/25)*
-- Fiction: [**There Is No Antimemetics Division**](fiction/2026/20260821-NoAntimemeticsDivision.md) by qntm *(2026/08/21)*
