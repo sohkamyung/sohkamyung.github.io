@@ -6,6 +6,7 @@ This is the page of my fiction book reviews in 2026, organised by the start/end 
 
 ## Reviewed in 2026
 
+- [**Tales from the Territory**](20261208-TalesTerritory.md) by Travis Baldree *(2026/12/08)*
 - [**Oliver's Great Big Universe: Volcanoes Are Hot!**](20261207-VolcanosAreHot.md) by Jorge Cham *(2026/12/07)*
 - [**Shroud**](20261124-Shroud.md) by Adrian Tchaikovsky *(2026/11/24)*
 - [**Sinophagia: A Celebration of Chinese Horror 2024**](20261112-Sinophagia.md) edited by Xueting Christine Ni *(2026/11/12)*

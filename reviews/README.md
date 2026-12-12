@@ -10,6 +10,7 @@ This is the main index page of my review of books (both fiction and non-fiction,
 
 ## Latest Reviews Added
 
+- Fiction: [**Tales from the Territory**](fiction/2026/20261208-TalesTerritory.md) by Travis Baldree *(2026/12/08)*
 - Fiction: [**Oliver's Great Big Universe: Volcanoes Are Hot!**](fiction/2026/20261207-VolcanosAreHot.md) by Jorge Cham *(2026/12/07)*
 - Fiction: [**Shroud**](fiction/2026/20261124-Shroud.md) by Adrian Tchaikovsky *(2026/11/24)*
 - On-line: ["It Might Be He Returns"](online/2026/20261130-MightBeHeReturns.md) by Fatima Taqvi *(2026/11/30)*
@@ -37,4 +38,3 @@ This is the main index page of my review of books (both fiction and non-fiction,
 - Fiction: [**The Hitchhiker's Guide to the Galaxy**](fiction/2026/20260902-HitchHikersGuideGalaxy.md) by Douglas Adams, illustrated by Chris Riddell *(2026/09/02)*
 - Fiction: [**Kill All Wizards**](fiction/2026/20260901-KillAllWizards.md) by Jedediah Berry *(2026/09/01)*
 - Non-fiction: [**Snakes of the World: A Guide to Every Family**](nonfiction/2026/20260827-SnakesWorld.md) by Mark O'Shea *(2026/08/27)*
-- Fiction: [**Sea of Charms**](fiction/2026/20260825-SeaOfCharms.md) by Sarah Beth Durst *(2026/08/25)*
