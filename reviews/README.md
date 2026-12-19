@@ -10,6 +10,9 @@ This is the main index page of my review of books (both fiction and non-fiction,
 
 ## Latest Reviews Added
 
+- Fiction: [**Oliver's Great Big Universe: Evolution Changes Everything!**](fiction/2026/20261215-EvolutionChangesEverything.md) by Jorge Cham *(2026/12/15)*
+- Fiction: [**For Ever More**](fiction/2026/20261209-ForEverMore.md) by Sue Lynn Tan *(2026/12/09)*
+- Magazine: Clarkesworld Magazine, [Issue 243](magazines/Clarkesworld/20261202-Clarkesworld243.md) *(2026/12/02)*
 - Fiction: [**Tales from the Territory**](fiction/2026/20261208-TalesTerritory.md) by Travis Baldree *(2026/12/08)*
 - Fiction: [**Oliver's Great Big Universe: Volcanoes Are Hot!**](fiction/2026/20261207-VolcanosAreHot.md) by Jorge Cham *(2026/12/07)*
 - Fiction: [**Shroud**](fiction/2026/20261124-Shroud.md) by Adrian Tchaikovsky *(2026/11/24)*
@@ -35,6 +38,3 @@ This is the main index page of my review of books (both fiction and non-fiction,
 - Magazine: Clarkesworld Magazine, [Issue 240](magazines/Clarkesworld/20260917-Clarkesworld240.md) *(2026/09/17)*
 - Non-fiction: [**This Is for Everyone**](nonfiction/2026/20260913-ThisIsForEveryone.md) by Tim Berners-Lee *(2026/09/13)*
 - Non-fiction: [**Square Kilometre Array: A Science Mega-Project in the Making, 1990-2012**](nonfiction/2026/20260903-SquareKilometreArray.md) by Richard T. Schilizzi, Ronald D. Ekers, Peter E. Dewdney, Philip Crosby *(2026/09/03)*
-- Fiction: [**The Hitchhiker's Guide to the Galaxy**](fiction/2026/20260902-HitchHikersGuideGalaxy.md) by Douglas Adams, illustrated by Chris Riddell *(2026/09/02)*
-- Fiction: [**Kill All Wizards**](fiction/2026/20260901-KillAllWizards.md) by Jedediah Berry *(2026/09/01)*
-- Non-fiction: [**Snakes of the World: A Guide to Every Family**](nonfiction/2026/20260827-SnakesWorld.md) by Mark O'Shea *(2026/08/27)*

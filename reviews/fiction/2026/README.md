@@ -6,6 +6,8 @@ This is the page of my fiction book reviews in 2026, organised by the start/end 
 
 ## Reviewed in 2026
 
+- [**Oliver's Great Big Universe: Evolution Changes Everything!**](20261215-EvolutionChangesEverything.md) by Jorge Cham *(2026/12/15)*
+- [**For Ever More**](20261209-ForEverMore.md) by Sue Lynn Tan *(2026/12/09)*
 - [**Tales from the Territory**](20261208-TalesTerritory.md) by Travis Baldree *(2026/12/08)*
 - [**Oliver's Great Big Universe: Volcanoes Are Hot!**](20261207-VolcanosAreHot.md) by Jorge Cham *(2026/12/07)*
 - [**Shroud**](20261124-Shroud.md) by Adrian Tchaikovsky *(2026/11/24)*

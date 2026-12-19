@@ -10,6 +10,8 @@ This is the main page of my fiction book reviews, organised by the start/end dat
 
 ## Latest Reviews Added
 
+- [**Oliver's Great Big Universe: Evolution Changes Everything!**](2026/20261215-EvolutionChangesEverything.md) by Jorge Cham *(2026/12/15)*
+- [**For Ever More**](2026/20261209-ForEverMore.md) by Sue Lynn Tan *(2026/12/09)*
 - [**Tales from the Territory**](2026/20261208-TalesTerritory.md) by Travis Baldree *(2026/12/08)*
 - [**Oliver's Great Big Universe: Volcanoes Are Hot!**](2026/20261207-VolcanosAreHot.md) by Jorge Cham *(2026/12/07)*
 - [**Shroud**](2026/20261124-Shroud.md) by Adrian Tchaikovsky *(2026/11/24)*
@@ -36,5 +38,3 @@ This is the main page of my fiction book reviews, organised by the start/end dat
 - [**Palaces of the Crow**](2026/20260620-PalacesCrow.md) by Ray Nayler *(2026/06/20)*
 - [**Platform Decay**](2026/20260620-PlatformDecay.md) by Martha Wells *(2026/06/20)*
 - [**Everybody Wants to Rule the World Except Me**](2026/20260616-WantsToRuleTheWorldExceptMe.md) by Django Wexler *(2026/06/16)*
-- [**How to Become the Dark Lord and Die Trying**](2026/20260610-BecomeDarkLordDieTrying.md) by Django Wexler *(2026/06/10)*
-- [**The Enchanted Greenhouse**](2026/20260603-EnchantedGreenhouse.md) by Sarah Beth Durst *(2026/06/03)*

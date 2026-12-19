@@ -6,6 +6,7 @@ This is the main page of my Clarkesworld magazine reviews, organised by the star
 
 ## Year 2026
 
+- Clarkesworld Magazine, [Issue 243](20261202-Clarkesworld243.md) *(2026/12/02)*
 - Clarkesworld Magazine, [Issue 242](20261106-Clarkesworld242.md) *(2026/11/06)*
 - Clarkesworld Magazine, [Issue 241](20261007-Clarkesworld241.md) *(2026/10/07)*
 - Clarkesworld Magazine, [Issue 240](20260917-Clarkesworld240.md) *(2026/09/17)*

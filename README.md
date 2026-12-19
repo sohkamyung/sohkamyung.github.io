@@ -16,6 +16,9 @@ This website is always a work-in-progress. Expect things to unexpectedly break f
 
 ### Added reviews
 
+- Fiction: [**Oliver's Great Big Universe: Evolution Changes Everything!**](reviews/fiction/2026/20261215-EvolutionChangesEverything.md) by Jorge Cham *(2026/12/15)*
+- Fiction: [**For Ever More**](reviews/fiction/2026/20261209-ForEverMore.md) by Sue Lynn Tan *(2026/12/09)*
+- Magazine: Clarkesworld Magazine, [Issue 243](reviews/magazines/Clarkesworld/20261202-Clarkesworld243.md) *(2026/12/02)*
 - Fiction: [**Tales from the Territory**](reviews/fiction/2026/20261208-TalesTerritory.md) by Travis Baldree *(2026/12/08)*
 - Fiction: [**Oliver's Great Big Universe: Volcanoes Are Hot!**](reviews/fiction/2026/20261207-VolcanosAreHot.md) by Jorge Cham *(2026/12/07)*
 - Fiction: [**Shroud**](reviews/fiction/2026/20261124-Shroud.md) by Adrian Tchaikovsky *(2026/11/24)*
@@ -35,6 +38,3 @@ This website is always a work-in-progress. Expect things to unexpectedly break f
 - Non-fiction: [**The Story of Birds: A New History from Their Dinosaur Origins to the Present**](reviews/nonfiction/2026/20261011-StoryBirds.md) by Steve Brusatte *(2026/10/11)*
 - Magazine: Clarkesworld Magazine, [Issue 241](reviews/magazines/Clarkesworld/20261007-Clarkesworld241.md) *(2026/10/07)*
 - Fiction: [**The Ladies of Grace Adieu and Other Stories**](reviews/fiction/2026/20261002-LadiesGradeAdieuOtherStories.md) by Susanna Clarke *(2026/10/02)*
-- Fiction: [**Enchanting the Fae Queen**](reviews/fiction/2026/20261001-EnchantingFaeQueen.md) by Stephanie Burgis *(2026/10/01)*
-- Fiction: [**Wooing the Witch Queen**](reviews/fiction/2026/20260929-WooingWitchQueen.md) by Stephanie Burgis *(2026/09/29)*
-- Fiction: [**Storyteller: A Tanith Lee Tribute Anthology**](reviews/fiction/2026/20260922-Storyteller.md) edited by Julie C. Day, Carina Bissett, Craig Laurance Gidney *(2026/09/22)*
