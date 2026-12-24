@@ -4,6 +4,8 @@
 
 This section holds tips and tricks I discovered that may be of use again in the future.
 
+| [My `Emacs` Configuration](emacs.md) |
+
 ## Gnome Desktop Environment under WSL
 
 WSL (Windows Subsystem for Linux) does not feature a full Gnome Desktop, but some Gnome settings still apply when running graphical applications like Emacs.
