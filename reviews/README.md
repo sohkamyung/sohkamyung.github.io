@@ -10,6 +10,7 @@ This is the main index page of my review of books (both fiction and non-fiction,
 
 ## Latest Reviews Added
 
+- Fiction: [**Prudence Marsh Is Not a Nobody Anymore**](fiction/2026/20261219-PrudenceMarshNotNobodyAnymore.md) by Emily Krempholtz *(2026/12/19)*
 - Fiction: [**Oliver's Great Big Universe: Evolution Changes Everything!**](fiction/2026/20261215-EvolutionChangesEverything.md) by Jorge Cham *(2026/12/15)*
 - Fiction: [**For Ever More**](fiction/2026/20261209-ForEverMore.md) by Sue Lynn Tan *(2026/12/09)*
 - Magazine: Clarkesworld Magazine, [Issue 243](magazines/Clarkesworld/20261202-Clarkesworld243.md) *(2026/12/02)*
@@ -37,4 +38,3 @@ This is the main index page of my review of books (both fiction and non-fiction,
 - Fiction: [**Storyteller: A Tanith Lee Tribute Anthology**](fiction/2026/20260922-Storyteller.md) edited by Julie C. Day, Carina Bissett, Craig Laurance Gidney *(2026/09/22)*
 - Magazine: Clarkesworld Magazine, [Issue 240](magazines/Clarkesworld/20260917-Clarkesworld240.md) *(2026/09/17)*
 - Non-fiction: [**This Is for Everyone**](nonfiction/2026/20260913-ThisIsForEveryone.md) by Tim Berners-Lee *(2026/09/13)*
-- Non-fiction: [**Square Kilometre Array: A Science Mega-Project in the Making, 1990-2012**](nonfiction/2026/20260903-SquareKilometreArray.md) by Richard T. Schilizzi, Ronald D. Ekers, Peter E. Dewdney, Philip Crosby *(2026/09/03)*

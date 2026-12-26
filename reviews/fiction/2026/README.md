@@ -6,6 +6,7 @@ This is the page of my fiction book reviews in 2026, organised by the start/end 
 
 ## Reviewed in 2026
 
+- [**Prudence Marsh Is Not a Nobody Anymore**](20261219-PrudenceMarshNotNobodyAnymore.md) by Emily Krempholtz *(2026/12/19)*
 - [**Oliver's Great Big Universe: Evolution Changes Everything!**](20261215-EvolutionChangesEverything.md) by Jorge Cham *(2026/12/15)*
 - [**For Ever More**](20261209-ForEverMore.md) by Sue Lynn Tan *(2026/12/09)*
 - [**Tales from the Territory**](20261208-TalesTerritory.md) by Travis Baldree *(2026/12/08)*
