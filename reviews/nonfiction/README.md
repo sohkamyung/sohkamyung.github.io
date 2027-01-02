@@ -10,6 +10,7 @@ This is the main page of my non-fiction book reviews, organised by the start/end
 
 ## Latest Reviews Added
 
+- [**Lost in Curiosity: Field Notes from Scientists' Adventures into the Unknown**](2026/20261227-LostCuriosity.md) by Roberta Kwok *(2026/12/27)*
 - [**Tyrant Lizard Queen: The Love, Life, and Terror of Earth's Greatest Carnivore**](2026/20261119-TyrantLizardQueen.md) by Riley Black *(2026/11/19)*
 - [**Insectopolis: A Natural History**](2026/20261104-Insectopolis.md) by Peter Kuper *(2026/11/04)*
 - [**Doctors by Nature: How Ants, Apes, and Other Animals Heal Themselves**](2026/20261027-DoctorsByNature.md) by Jaap de Roode *(2026/10/27)*
@@ -37,4 +38,3 @@ This is the main page of my non-fiction book reviews, organised by the start/end
 - [**Intraterrestrials: Discovering the Strangest Life on Earth**](2025/20251117-Intraterrestrials.md) by Karen G. Lloyd *(2025/11/17)*
 - [**Beetles of the World: A Natural History**](2025/20251028-BeetlesWorld.md) by Maxwell V. L. Barclay, Patrice Bouchard *(2025/10/28)*
 - [**Dinner with King Tut: How Rogue Archaeologists Are Recreating the Sights, Sounds, Smells, and Tastes of Lost Civilizations**](2025/20251016-DinnerKingTut.md) by Sam Kean *(2025/10/16)*
-- [**Zen Pencils Volume Two: Dream the Impossible Dream**](2016/20161203-ZenPencilsVol2DreamImpossibleDream.md) by Gavin Aung Than *(2016/12/03)*

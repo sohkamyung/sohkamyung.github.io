@@ -10,6 +10,7 @@ This is the main index page of my review of books (both fiction and non-fiction,
 
 ## Latest Reviews Added
 
+- Non-fiction: [**Lost in Curiosity: Field Notes from Scientists' Adventures into the Unknown**](nonfiction/2026/20261227-LostCuriosity.md) by Roberta Kwok *(2026/12/27)*
 - Fiction: [**Prudence Marsh Is Not a Nobody Anymore**](fiction/2026/20261219-PrudenceMarshNotNobodyAnymore.md) by Emily Krempholtz *(2026/12/19)*
 - Fiction: [**Oliver's Great Big Universe: Evolution Changes Everything!**](fiction/2026/20261215-EvolutionChangesEverything.md) by Jorge Cham *(2026/12/15)*
 - Fiction: [**For Ever More**](fiction/2026/20261209-ForEverMore.md) by Sue Lynn Tan *(2026/12/09)*
@@ -37,4 +38,3 @@ This is the main index page of my review of books (both fiction and non-fiction,
 - Fiction: [**Wooing the Witch Queen**](fiction/2026/20260929-WooingWitchQueen.md) by Stephanie Burgis *(2026/09/29)*
 - Fiction: [**Storyteller: A Tanith Lee Tribute Anthology**](fiction/2026/20260922-Storyteller.md) edited by Julie C. Day, Carina Bissett, Craig Laurance Gidney *(2026/09/22)*
 - Magazine: Clarkesworld Magazine, [Issue 240](magazines/Clarkesworld/20260917-Clarkesworld240.md) *(2026/09/17)*
-- Non-fiction: [**This Is for Everyone**](nonfiction/2026/20260913-ThisIsForEveryone.md) by Tim Berners-Lee *(2026/09/13)*

@@ -16,6 +16,7 @@ This website is always a work-in-progress. Expect things to unexpectedly break f
 
 ### Added reviews
 
+- Non-fiction: [**Lost in Curiosity: Field Notes from Scientists' Adventures into the Unknown**](reviews/nonfiction/2026/20261227-LostCuriosity.md) by Roberta Kwok *(2026/12/27)*
 - Fiction: [**Prudence Marsh Is Not a Nobody Anymore**](reviews/fiction/2026/20261219-PrudenceMarshNotNobodyAnymore.md) by Emily Krempholtz *(2026/12/19)*
 - Fiction: [**Oliver's Great Big Universe: Evolution Changes Everything!**](reviews/fiction/2026/20261215-EvolutionChangesEverything.md) by Jorge Cham *(2026/12/15)*
 - Fiction: [**For Ever More**](reviews/fiction/2026/20261209-ForEverMore.md) by Sue Lynn Tan *(2026/12/09)*
@@ -37,4 +38,3 @@ This website is always a work-in-progress. Expect things to unexpectedly break f
 - Fiction: [**The Geomagician**](reviews/fiction/2026/20261022-Geomagician.md) by Jennifer Mandula *(2026/10/22)*
 - Fiction: [**Stay for a Spell**](reviews/fiction/2026/20261019-StaySpell.md) by Amy Coombe *(2026/10/19)*
 - Non-fiction: [**The Story of Birds: A New History from Their Dinosaur Origins to the Present**](reviews/nonfiction/2026/20261011-StoryBirds.md) by Steve Brusatte *(2026/10/11)*
-- Magazine: Clarkesworld Magazine, [Issue 241](reviews/magazines/Clarkesworld/20261007-Clarkesworld241.md) *(2026/10/07)*
